@@ -1,0 +1,9 @@
+def power(x, n):
+    if n == 0:
+        return 1
+    return x * power(x, n - 1)
+
+x, n = map(int, input().split())
+if n < 0:
+    raise SystemExit("Exponent n must be non-negative.")
+print(power(x, n))
